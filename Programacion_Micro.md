@@ -13,14 +13,16 @@ Todos estos módulos (excepto servidor) fueron utilizados en el archivo main. En
 
 ## LIBRERÍAS
 En este archivo se deben incluir todos los módulos creados por nosotros y además la librería estandar de Arduino.h
-```#include <Arduino.h>
+```
+#include <Arduino.h>
 // OWN CLASSES
 #include <Casillero.h>
 #include <Hour.h>
 #include <Sensor_Inercial.h>
 #include <SoC.h>
 #include <USB_Comunication.h>
-#include <Pantalla_TFT.h>```
+#include <Pantalla_TFT.h>
+```
 
 ## DEFINICIONES
 Para facilitar la comprensión de las lineas de código se definieron varias constantes. En un primer grupo, se definen las constantes genéricas como las velocidades de las comunicaciones, circunferencia de la rueda, tiempo en espera antes de enviar los datos, etc. Tras esto se definen las cosas necesarias para el control de batería (tipo carga y fuente y los consumos de cada elemento). Por último, se definen los pines que se utilizan.
