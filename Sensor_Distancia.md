@@ -30,7 +30,7 @@ Te devuelve un String explicando que error ha dado. `String get_error();`
 ### Get Range
 Te devuelve el rango como un uint8_t. `uint8_t get_range();`
 
-## Get Distance
+### Get Distance
 Este método te devuelve un float que se calcula de la siguiente forma: m*range+b. El valor de m y de b se han calculado a través de hacer varias muestras a distintas distancias e interpolar.
 
 **AUN NO SE HA HECHO ESTA INTERPOLACIÓN, CUANDO SE HAGA AÑADIR AQUÍ LOS VALORES Y GRÁFICAS DE MATLAB**
