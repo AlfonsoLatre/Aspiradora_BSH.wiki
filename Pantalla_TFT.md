@@ -2,7 +2,7 @@
 Dentro de esta clase hay dos parámetros que son la "pantalla" como tal (un objeto Adafruit_ST7789) y el color de fondo que se desea poner.
 En cuanto a los métodos tenemos los siguientes:
 ### Constructor
-Este método crea un objeto de tipo Pantalla_TFT. Es necesario pasarle todos los pines que van a usarse (MOSI_PIN y SCLK_PIN no son obligatorios ponerlos, en caso de no hacerlo se ponen el 11 y 12).
+Este método crea un objeto de tipo Pantalla_TFT. Esta pantalla funciona via SPI. Por tanto, es necesario pasarle todos los pines que van a usarse (MOSI_PIN y SCLK_PIN no son obligatorios ponerlos. En caso de no hacerlo se ponen automaticamente en los Hardware).
 
 `Pantalla_TFT(int CS_PIN,int DC_PIN,int RST_PIN,int MOSI_PIN,int SCLK_PIN);`
 
