@@ -56,13 +56,13 @@ Sirve para indicar que el elemento está consumiendo. La llamada es: `void turnO
 Este método calcula el estado actual de la batería considerando todas las cargas/fuentes que hay activas en este momento y cuanto consume. Además, debe indicarse cuanto ha pasado desde la última muestra en segundos (considera que el consumo es constante en el tiempo y que justo tras la ultima muestra se pasó a este estado de las cargas/fuentes). La llamada es: `void calculateSoC(uint8_t dt);`
 
 ### get Level
-Devuelve un float con el nivel de batería en porcentaje (entre 0 y 100)
+Devuelve un float con el nivel de batería en porcentaje (entre 0 y 100). La llamada es `float getLevel();`
 
 ### get Level as Enum
-Devuelve un elemento de la enumeración SoCLevel según la batería que tenga
+Devuelve un elemento de la enumeración SoCLevel según la batería que tenga. La llamada es `SoCLevel getLevelAsEnum();`
 
 ### to String
-Devuleve el porcentaje de batería como un String para poder imprimirlo por pantalla
+Devuleve el porcentaje de batería como un String para poder imprimirlo por pantalla. La llamada es `String ToString();`
 
 
 [Volver a la página general de programación del microporcesador](Programacion_Micro)
