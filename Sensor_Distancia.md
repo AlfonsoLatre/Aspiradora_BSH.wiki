@@ -24,6 +24,9 @@ Este método se encarga de comunicarse con el sensor para recibir los datos. Deb
 
 El método almacena este range internamente pero no te lo devuelve. Lo único que devuelve es true o false si ha podido hacer la medida o no. La llamada es: `bool ask_distance();`
 
+En cuanto a la forma de ordenarlos de menor a mayor se usa el método de la burbuja. Este se basa en ir recorriendo el array y comparando las posiciones adyacentes (1 y 2), (2 y 3), (3 y 4), etc. Y si la primera es mayor que la segunda se cambian de posición. Con ello, al final de una pasada, te aseguras que el valor máximo esté en la última posición. Tras esto se repite el bucle pero ahora en vez de llegando a la última posición solo hasta la penultima. Así tras n (siendo en el tamaño de array) pasadas se tiene el array ordenado.
+
+
 ### Get Error
 Te devuelve un String explicando que error ha dado. `String get_error();`
 
