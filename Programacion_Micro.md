@@ -6,7 +6,7 @@ La programación del proyecto se dividió en módulos (dentro de la carpeta lib)
 4. [Casillero](Casillero): en este módulo están las funciones para crear y editar la cuadrícula que se hace de la casa y por los puntos por los que se pasa
 5. [Hour](Hour): en este módulo se encuentran los objetos de tipo hora (horas-minutos-segundos) y las funciones para editarlas
 6. [SoC](SoC): aquí nos encontramos con las funciones para controlar el nivel de carga de la batería
-7. [Servidor](Servidor): en este módulo se encuentra la comunicación via Wifi con un servidor. Sin embargo, por problemas con el micro no se pudo utilizar por lo que se hizo el siguiente módulo.
+7. Servidor: en este módulo se encuentra la comunicación via Wifi con un servidor. Sin embargo, por problemas con el micro no se pudo utilizar por lo que se hizo el siguiente módulo. (Debido a que no se utiliza no se ve necesario la implementación de una Wiki para el mismo)
 8. [Comunicación Via USB](Comunicacion_USB): módulo con la comunicación via serial con el ordenador para enviar la información.
 
 Todos estos módulos (excepto servidor) fueron utilizados en el archivo main. En este se encuentra el código que se ejecuta como tal. Ahora se va a proceder a explicarlo:
