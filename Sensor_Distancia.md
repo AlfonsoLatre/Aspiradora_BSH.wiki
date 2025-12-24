@@ -1,4 +1,4 @@
-# Sensor Distancia
+# SENSOR DE DISTANCIA
 Esta clase nos permite controlar un sensor de distancia de tipo Adafruit_VL6180X. El cual, se comunica via I2C. Esta clase tiene dos constantes (m y b) que nos permiten pasar del rango registrado a una distancia en cm.
 
 Además, tiene los siguientes parámetros:
