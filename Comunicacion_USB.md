@@ -18,15 +18,38 @@ En esta clase hay varios parámetros pero son internos del sistema y el usuario 
 Además existen varios métodos privados y públicos:
 
 ### WRITE
+Enviar un mensaje al ordenador. A este método hay que pasarle un puntero del mensaje en bruto y la longitud del mismo. Este se encarga de añadir el HEADER, FOOTER y el CHECKSUM de forma opaca para el usuario.
+Además, este método es privado, es decir, no se puede llamar desde el archivo main.
+
 ### READ
+Este método permite leer un mensaje enviado desde el ordenador e interpretarlo (quitar el HEADER y FOOTER y comprobar si el mensaje ha llegado bien con el checksum). Devuelve true si ha podido leer correctamente el mensaje y false si no. Este método es privado, es decir, no se puede llamar desde el archivo main.
+
 ### GET MESSAGE
+Este método nos devuelve la respuesta enviada desde el ordenador. Este método es privado, es decir, no se puede llamar desde el archivo main.
+
 ### GET MESSAGE LENGTH
+Este métdoo nos devuelve la longitud de la respuesta enviada desde el ordenador. Este método es privado, es decir, no se puede llamar desde el archivo main.
+
 ### Constructor
+Sirve para crear un objeto de tipo comunicación usb. La llamada es: `USB_Comunication(HardwareSerial* serialPort);` y el serialPort suele ser Serial.
+
 ### BEGIN
+Inicia el puerto serie con el buadrate correspondiente. Si no se indica nada se considera 115200. La llamdada es: `void begin(uint32_t baudrate);`
+
 ### CREATE SESSION
+Sirve para crear una sesión para enviar datos al servidor. Al hacer la llamada, el servidor devuelve un session_id que se guarda en los parámetros del objeto. La llamada al método se hace con: `bool createSession();`
+
 ### DELETE SESSION
+Cierra la sesión (borra el session_id y su longitud). La llamada es: `void deleteSession();`
+
 ### SEND ULTRASONIC
+Envia el valor del ultrasónico inicial y final de la limpieza. Como parámetros es necesario pasarle ambos valores (la distancia como un float): `bool sendUS(float initUS, float endUS);`
+
 ### SEND HOURS
+Este método envia la hora de inicio y final de la limpieza. Se pasan como parámetros dos objetos horas y el código se encarga de enviarlo para poder visualizarlo en el servidor como una hora (hh::mm:ss). La llamada es: `bool sendHours(Hour initHour, Hour endHour);` y devuelve true cuando lo ha podido hacer. 
+
 ### SEND MATRIX
+Este método envia el mapeo de la casa para poder ser interpretada en el servidor. Se le debe pasar un puntero del objeto Casillero. `bool sendMatrix(Casillero* matrix);`. Al igual que los dos anteriores, devuelve true cuando ha podido enviarla correctamente
+
 
 [Volver a la página general de programación del microporcesador](Programacion_Micro)
