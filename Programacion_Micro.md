@@ -46,6 +46,9 @@ En cuanto a las interrupciones, unicamente activan un flag (por si saltan varias
 4. oneSec(): interrupción periodica cada 1 segundo para llevar una cuenta del tiempo transcurrido
 
 ## SET-UP
+En el set-up se activan los puertos (entradas y salidas), interrupciones (tanot hardware como un timer de 1 segundos) y se inician los objetos
+
 ## LOOP
+Se implementa la máquina de estados vista en los entregables. 
 
 [Volver a la pagina principal del proyecto](Home)
